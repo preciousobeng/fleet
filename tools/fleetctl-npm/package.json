@@ -16,9 +16,9 @@
   },
   "homepage": "https://fleetdm.com",
   "dependencies": {
-    "axios": "^0.28.0",
+    "axios": "^1.13.5",
     "rimraf": "3.0.2",
-    "tar": "^6.1.9"
+    "tar": "^7.5.11"
   },
   "keywords": [
     "osquery",
